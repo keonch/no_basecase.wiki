@@ -7,14 +7,22 @@
 + `GET /api/users`
 + `POST /api/users`
 
+### `session`
++ `GET /api/session`
++ `POST /api/session`
++ `DELETE /api/session`
+
 ### `questions`
 + `GET /api/questions`
-+ `GET /api/questions/:id`
 + `POST /api/questions`
-+ `PATCH /api/questions/:id`
-+ `DELETE /api/questions/:id`
++ `GET /api/question/:question_id`
++ `PATCH /api/question/:question_id`
++ `DELETE /api/question/:question_id`
 
 ### `answers`
 + `POST /api/answers`
-+ `PATCH /api/answers`
-+ `DELETE /api/answers`
++ `PATCH /api/answer/:answer_id`
++ `DELETE /api/answer/:answer_id`
+
+### `tags`
++ `POST /api/tags`
