@@ -16,30 +16,51 @@
 | user_id | integer | not null |
 
 ### answers
-* body
-* votes
-* user_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| body | text | not null |
+| user_id | integer | not null |
+| question_id | integer | not null |
+
+### answers
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| body | text | not null |
+| user_id | integer | not null |
+| question_id | integer | not null |
 
 ### comments
-* body
-* votes
-* user_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| body | text | not null |
+| user_id | integer | not null |
 
 ### questions_comments
-* comment_id
-* question_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| comment_id | integer | not null |
+| question_id | integer | not null |
 
 ### answers_comments
-* comment_id
-* answer_id
-
-### questions_answers
-* question_id
-* answer_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| comment_id | integer | not null |
+| answer_id | integer | not null |
 
 ### tags
-* name
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| name | text | not null |
 
 ### taggings
-* question_id
-* tag_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| tag_id | integer | not null |
+| question_id | integer | not null |
