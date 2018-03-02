@@ -1,5 +1,10 @@
 ## Frontend Routes
-
++ `/login`
++ `/signup`
++ `/index`
++ `/questions/new`
++ `/questions/:question_id`
++ `/questions/:question_id/edit`
 
 ## API Endpoints
 
