@@ -23,14 +23,6 @@
 | user_id | integer | not null |
 | question_id | integer | not null |
 
-### answers
-| Name | Type | Constraint |
-| --- | --- | --- |
-| id | integer | not null |
-| body | text | not null |
-| user_id | integer | not null |
-| question_id | integer | not null |
-
 ### comments
 | Name | Type | Constraint |
 | --- | --- | --- |
