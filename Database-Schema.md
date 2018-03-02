@@ -1,15 +1,19 @@
 ### users
-* id
-* email
-* password_digest
-* session_token
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| email | string | not null |
+| password_digest | string | not null |
+| session_token | string | not null |
 
 ### questions
-* title
-* body
-* votes
-* views
-* user_id
+| Name | Type | Constraint |
+| --- | --- | --- |
+| id | integer | not null |
+| title | string | not null |
+| body | text | not null |
+| views | integer | not null |
+| user_id | integer | not null |
 
 ### answers
 * body
