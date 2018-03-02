@@ -1,3 +1,4 @@
+### Feature
 * New account creation, login, and guest/demo login
 * A production README
 * Hosting on Heroku
@@ -5,6 +6,8 @@
 * Answer Questions
 * Search for Questions
 * Upvote / Downvote Answer
+
+### Bonus Features
 * Bonus: Question Categories
 * Bonus: Comment on Questions / Answers
 * Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
