@@ -13,3 +13,8 @@
 + `POST /api/questions`
 + `PATCH /api/questions/:id`
 + `DELETE /api/questions/:id`
+
+### `answers`
++ `POST /api/answers`
++ `PATCH /api/answers`
++ `DELETE /api/answers`
