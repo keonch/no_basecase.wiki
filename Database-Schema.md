@@ -1,6 +1,7 @@
 ### users
 * id
 * username
+* email
 * password_digest
 * session_token
 
