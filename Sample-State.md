@@ -24,6 +24,20 @@
         answered: true
       }
     }
+  },
+  session: {
+    currentUser: {
+      id: 57,
+      username: "a_user",
+      img_url: "example.jpg"
+    }
+  },
+  errors: {
+    login: [],
+    form: []
+  },
+  ui: {
+    loading: true;
   }
 }
 ```
