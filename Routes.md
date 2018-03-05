@@ -29,5 +29,10 @@
 + `PATCH /api/answer/:answer_id`
 + `DELETE /api/answer/:answer_id`
 
+### `comments`
++ `POST /api/questions/:question_id/`
++ `PATCH /api/question/:question_id/:comment_id`
++ `DELETE /api/question/:question_id/:comment_id`
+
 ### `tags`
 + `POST /api/tags`
