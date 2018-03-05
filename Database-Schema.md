@@ -14,6 +14,7 @@
 | body | text | not null |
 | views | integer | not null |
 | user_id | integer | not null |
+| comments | text |  |
 
 ### answers
 | Name | Type | Constraint |
@@ -21,7 +22,7 @@
 | id | integer | not null |
 | body | text | not null |
 | user_id | integer | not null |
-| question_id | integer | not null |
+| comments | text |  |
 
 ### comments
 | Name | Type | Constraint |
@@ -29,20 +30,7 @@
 | id | integer | not null |
 | body | text | not null |
 | user_id | integer | not null |
-
-### questions_comments
-| Name | Type | Constraint |
-| --- | --- | --- |
-| id | integer | not null |
-| comment_id | integer | not null |
-| question_id | integer | not null |
-
-### answers_comments
-| Name | Type | Constraint |
-| --- | --- | --- |
-| id | integer | not null |
-| comment_id | integer | not null |
-| answer_id | integer | not null |
+| parent_id | integer | not null |
 
 ### tags
 | Name | Type | Constraint |
