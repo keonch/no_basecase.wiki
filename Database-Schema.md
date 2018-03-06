@@ -14,7 +14,6 @@
 | body | text | not null |
 | views | integer | not null |
 | user_id | integer | not null |
-| comments | text |  |
 
 ### answers
 | Name | Type | Constraint |
@@ -22,7 +21,7 @@
 | id | integer | not null |
 | body | text | not null |
 | user_id | integer | not null |
-| comments | text |  |
+| question_id | integer | not null |
 
 ### comments
 | Name | Type | Constraint |
